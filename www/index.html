@@ -25,6 +25,7 @@ a.btn{display:block;margin-top:12px}
 <div class="btns"><input id="nm" placeholder="Örn. Doom Shroud"><button id="nmgo" style="flex:0 0 auto">Ara</button></div>
 <label for="t">Ya da eşya metni (oyunda Ctrl+C)</label>
 <textarea id="t" placeholder="Item Class: ... ile başlayan metni yapıştır"></textarea>
-<div class="btns"><button class="sec" id="paste">Panodan yapıştır</button><button id="go">Fiyatla</button></div>
+<div class="btns"><button class="sec" id="photo">📷 Fotoğraf</button><button class="sec" id="paste">Panodan yapıştır</button><button id="go">Fiyatla</button></div>
+<input type="file" id="file" accept="image/*" hidden>
 <div id="status" class="muted"></div><div id="out"></div>
-<script src="app.js"></script></body></html>
+<script src="vendor/tesseract.min.js"></script><script src="app.js"></script><script src="ocr.js"></script></body></html>
