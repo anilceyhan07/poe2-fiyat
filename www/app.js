@@ -6,7 +6,7 @@ const RANGE = /\((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)\)/g;
 const API = "https://www.pathofexile.com/api/trade2";
 const SITE = "https://www.pathofexile.com/trade2/search/poe2/";
 const STATUS = "online";             // sonuç gelmezse "securable" dene
-const UA = "poe2-fiyat-android/0.1 (contact: senin-mailin@example.com)"; // mailini yaz
+const UA = "poe2-fiyat-android/0.1 (contact: anilceyhan007@gmail.com)"; // mailini yaz
 const MIN_INTERVAL = 1500;
 const DEFAULT_LEAGUE = "Conquerors of Wraeclast";
 
