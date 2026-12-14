@@ -1,0 +1,6 @@
+{
+  "appId": "com.poe2.fiyat",
+  "appName": "PoE2 Fiyat",
+  "webDir": "www",
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
