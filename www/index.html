@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 Fiyat</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--card:#f1efe9;--accent:#b8860b;--muted:#6a6a6a;--line:#cfcac0}
+@media(prefers-color-scheme:dark){:root{--bg:#14120f;--fg:#eee;--card:#221f1a;--accent:#e0b04a;--muted:#aaa;--line:#3a352c}}
+body{margin:0;padding:16px;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,sans-serif}
+h1{font-size:20px;margin:4px 0 10px}
+textarea,input{width:100%;box-sizing:border-box;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:15px system-ui,sans-serif}
+textarea{height:150px;font:13px monospace}
+label{display:block;margin-top:10px;font-size:14px;color:var(--muted)}
+.btns{display:flex;gap:8px;margin-top:10px}
+button,a.btn{flex:1;padding:13px;border:0;border-radius:8px;font-size:16px;font-weight:600;text-align:center;text-decoration:none;background:var(--accent);color:#111}
+button.sec{background:var(--card);color:var(--fg);border:1px solid var(--line)}
+button:disabled{opacity:.5}
+.card{background:var(--card);border-radius:8px;padding:12px;margin-top:12px}
+.row{display:flex;justify-content:space-between;padding:3px 0}.muted{color:var(--muted);font-size:14px}
+a.btn{display:block;margin-top:12px}
+</style></head><body>
+<h1>PoE2 Fiyat</h1>
+<label for="lg">Lig</label>
+<input id="lg" list="leagues" value="Conquerors of Wraeclast"><datalist id="leagues"></datalist>
+<label for="nm">Eşya adıyla ara</label>
+<div class="btns"><input id="nm" placeholder="Örn. Doom Shroud"><button id="nmgo" style="flex:0 0 auto">Ara</button></div>
+<label for="t">Ya da eşya metni (oyunda Ctrl+C)</label>
+<textarea id="t" placeholder="Item Class: ... ile başlayan metni yapıştır"></textarea>
+<div class="btns"><button class="sec" id="paste">Panodan yapıştır</button><button id="go">Fiyatla</button></div>
+<div id="status" class="muted"></div><div id="out"></div>
+<script src="app.js"></script></body></html>
