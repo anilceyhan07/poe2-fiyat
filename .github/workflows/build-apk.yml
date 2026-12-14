@@ -13,6 +13,14 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - run: npm install
+      - name: OCR dosyalarini ekle
+        run: |
+          npm install --no-save tesseract.js@5
+          mkdir -p www/vendor
+          cp node_modules/tesseract.js/dist/tesseract.min.js node_modules/tesseract.js/dist/worker.min.js www/vendor/
+          cp node_modules/tesseract.js-core/tesseract-core-simd-lstm.wasm.js node_modules/tesseract.js-core/tesseract-core-lstm.wasm.js www/vendor/
+          curl -fsSL -o www/vendor/eng.traineddata https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata
+          ls -la www/vendor
       - run: npx cap add android
       - run: npx cap sync android
       - name: Build debug APK
